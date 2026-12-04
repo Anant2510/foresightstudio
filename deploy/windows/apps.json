@@ -8,6 +8,7 @@
     {"name": "careai", "repo": "anant2510/CareAI", "branch": "main"},
     {"name": "assureai", "repo": "anant2510/AssureAI", "branch": "main"},
     {"name": "wealthai", "repo": "anant2510/wealthai", "branch": "main"},
-    {"name": "clienteling-ai", "repo": "anant2510/clienteling-ai", "branch": "vm-build"}
+    {"name": "clienteling-ai", "repo": "anant2510/clienteling-ai", "branch": "vm-build"},
+    {"name": "interactivecasestudy", "repo": "anant2510/InteractiveCaseStudy", "branch": "main"}
   ]
 }
